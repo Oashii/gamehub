@@ -1,0 +1,202 @@
+[
+  {
+    "id":1,
+    "title": "Pixel City Runners",
+    "coverPhoto": "/data/images/1.jpg",
+    "category": "Platformer",
+    "downloadLink": "https://example.com/download/pixel-city",
+    "description": "A neon-soaked endless runner through a retro-futuristic cityscape full of dazzling lights and obstacles.",
+    "ratings": "4.8",
+    "developer": "NeonByte Studios"
+  },
+  {
+    "id":2,
+    "title": "Galactic Raiders",
+    "coverPhoto": "/data/images/2.png",
+    "category": "Shooter",
+    "downloadLink": "https://example.com/download/galactic-raiders",
+    "description": "A space shooter where you command a starship to battle alien fleets and collect rare cosmic artifacts.",
+    "ratings": "4.6",
+    "developer": "Nova Interactive"
+  },
+  {
+    "id":3,
+    "title": "Dungeon Echoes",
+    "coverPhoto": "/data/images/3.jpg",
+    "category": "RPG",
+    "downloadLink": "https://example.com/download/dungeon-echoes",
+    "description": "An atmospheric RPG that challenges players to explore forgotten dungeons filled with ancient secrets.",
+    "ratings": "4.9",
+    "developer": "MythCore Games"
+  },
+  {
+    "id":4,
+    "title": "Aqua Drift",
+    "coverPhoto": "/data/images/4.png",
+    "category": "Racing",
+    "downloadLink": "https://example.com/download/aqua-drift",
+    "description": "A futuristic water racing game with high-speed jet crafts and dynamic weather systems.",
+    "ratings": "4.3",
+    "developer": "HydroWave Studios"
+  },
+  {
+    "id":5,
+    "title": "Forest Spirits",
+    "coverPhoto": "/data/images/5.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://example.com/download/forest-spirits",
+    "description": "Guide ancient spirits through enchanted forests, solving puzzles and uncovering lost memories.",
+    "ratings": "4.7",
+    "developer": "DreamSeed Games"
+  },
+  {
+    "id":6,
+    "title": "Cyber Clash",
+    "coverPhoto": "/data/images/6.jpg",
+    "category": "Action",
+    "downloadLink": "https://example.com/download/cyber-clash",
+    "description": "Engage in high-octane cyberpunk battles using advanced weapons and fast-paced parkour moves.",
+    "ratings": "4.5",
+    "developer": "TechNova Entertainment"
+  },
+  {
+    "id":7,
+    "title": "Mystic Valley",
+    "coverPhoto": "/data/images/7.jpg",
+    "category": "Fantasy",
+    "downloadLink": "https://example.com/download/mystic-valley",
+    "description": "Explore magical valleys, tame mystical creatures, and master nature-based spells.",
+    "ratings": "4.2",
+    "developer": "SpiritForge"
+  },
+  {
+    "id":8,
+    "title": "Zero Hour",
+    "coverPhoto": "/data/images/8.jpg",
+    "category": "FPS",
+    "downloadLink": "https://example.com/download/zero-hour",
+    "description": "A tactical FPS game focusing on team strategy, realism, and close-quarter combat missions.",
+    "ratings": "4.6",
+    "developer": "Krafton Studio"
+  },
+  {
+    "id":9,
+    "title": "Tiny Builder",
+    "coverPhoto": "/data/images/9.jpeg",
+    "category": "Simulation",
+    "downloadLink": "https://example.com/download/tiny-builder",
+    "description": "Design, build, and expand your miniature world with creative construction tools and cute physics.",
+    "ratings": "4.4",
+    "developer": "Brickify Labs"
+  },
+  {
+    "id": 10,
+    "title": "Phantom Racer",
+    "coverPhoto": "/data/images/10.jpg",
+    "category": "Racing",
+    "downloadLink": "https://example.com/download/phantom-racer",
+    "description": "Race through haunted highways at night, avoiding ghostly obstacles and earning spirit points.",
+    "ratings": "4.7",
+    "developer": "DarkLight Games"
+  },
+  {
+    "id": 11,
+    "title": "Battlefront Genesis",
+    "coverPhoto": "/data/images/11.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://example.com/download/battlefront-genesis",
+    "description": "Build armies, form alliances, and conquer territories in this strategic sci-fi war simulator.",
+    "ratings": "4.8",
+    "developer": "IronClash Studios"
+  },
+  {
+    "id": 12,
+    "title": "Neon Drift",
+    "coverPhoto": "/data/images/12.jpg",
+    "category": "Racing",
+    "downloadLink": "https://example.com/download/neon-drift",
+    "description": "Burn through neon-lit tracks in an adrenaline-filled racing experience with synthwave vibes.",
+    "ratings": "4.9",
+    "developer": "Velocity Vision"
+  },
+  {
+    "id": 13,
+    "title": "Island Quest",
+    "coverPhoto": "/data/images/13.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://example.com/download/island-quest",
+    "description": "Survive and thrive on a deserted island by crafting, exploring, and discovering hidden treasures.",
+    "ratings": "4.4",
+    "developer": "Oceanic Games"
+  },
+  {
+    "id": 14,
+    "title": "Sky Forge Heroes",
+    "coverPhoto": "/data/images/14.jpg",
+    "category": "Action",
+    "downloadLink": "https://example.com/download/sky-forge-heroes",
+    "description": "Assemble a team of sky warriors and battle through floating arenas in this action-packed game.",
+    "ratings": "4.6",
+    "developer": "CloudArc Studio"
+  },
+  {
+    "id": 15,
+    "title": "Dark Horizon",
+    "coverPhoto": "/data/images/15.png",
+    "category": "Sci-Fi",
+    "downloadLink": "https://example.com/download/dark-horizon",
+    "description": "Explore the edge of the galaxy and face unknown threats in this space survival adventure.",
+    "ratings": "4.5",
+    "developer": "StellarWorks"
+  },
+  {
+    "id": 16,
+    "title": "The Lost Signal",
+    "coverPhoto": "/data/images/16.jpg",
+    "category": "Horror",
+    "downloadLink": "https://example.com/download/the-lost-signal",
+    "description": "A psychological horror experience where you uncover the mystery behind eerie radio signals.",
+    "ratings": "4.1",
+    "developer": "EchoByte Studios"
+  },
+  {
+    "id": 17,
+    "title": "Quantum Shift",
+    "coverPhoto": "/data/images/17.png",
+    "category": "Puzzle",
+    "downloadLink": "https://example.com/download/quantum-shift",
+    "description": "Bend time and manipulate reality to solve complex puzzles in a surreal sci-fi world.",
+    "ratings": "4.9",
+    "developer": "MindWarp Games"
+  },
+  {
+    "id": 18,
+    "title": "Street Duel X",
+    "coverPhoto": "/data/images/18.jpg",
+    "category": "Fighting",
+    "downloadLink": "https://example.com/download/street-duel-x",
+    "description": "Enter intense one-on-one street battles with stunning visuals and combo-driven gameplay.",
+    "ratings": "4.6",
+    "developer": "BladeEdge Entertainment"
+  },
+  {
+    "id": 19,
+    "title": "Mecha Arena",
+    "coverPhoto": "/data/images/19.jpg",
+    "category": "Action",
+    "downloadLink": "https://example.com/download/mecha-arena",
+    "description": "Control customizable battle mechs in team-based arena combat with explosive weaponry.",
+    "ratings": "4.7",
+    "developer": "TitanCore Labs"
+  },
+  {
+    "id": 20,
+    "title": "Echo Runner",
+    "coverPhoto": "/data/images/20.png",
+    "category": "Platformer",
+    "downloadLink": "https://example.com/download/echo-runner",
+    "description": "Dash through echo-filled realms with rhythm-based movement and energetic background beats.",
+    "ratings": "4.8",
+    "developer": "PulsePlay Studios"
+  }
+]
