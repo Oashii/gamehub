@@ -6,7 +6,7 @@ GameHub is a web application that allows users to browse, register, and log in t
 
 ## Live URL
 
-[https://apphub-43dbb.web.app]
+[https://gamehuub.netlify.app/]
 
 ## Key Features
 
